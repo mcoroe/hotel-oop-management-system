@@ -1,0 +1,61 @@
+﻿# Build / Qt / CMake
+build/
+build_*/
+Desktop_Qt_*/
+dist/
+Output/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_*
+compile_commands.json
+.qtc_clangd/
+.qtcreator/
+
+# Compiled / binary artifacts
+*.exe
+*.dll
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+
+# Qt user / IDE
+*.user
+*.user.*
+*.autosave
+*.pro.user*
+.vs/
+.vscode/
+.idea/
+*.sln
+*.vcxproj*
+
+# OS / temp
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Secrets / sensitive (never commit)
+.env
+.env.*
+*secret*
+*token*
+*password*
+*credential*
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+*.sqlite
+*.sqlite3
+*.db
+
+# Installer output
+*.msi
