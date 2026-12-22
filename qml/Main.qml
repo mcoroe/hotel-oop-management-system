@@ -523,6 +523,7 @@ ApplicationWindow {
     /* Top action bar */
     Rectangle {
         id: topBar
+        enabled: window.showMainView
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.top: parent.top

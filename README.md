@@ -1,6 +1,6 @@
-﻿# Hotel OOP Management System
+# Hotel OOP Management System
 
-![Version](https://img.shields.io/badge/version-1.0.0-b91c1c)
+![Version](https://img.shields.io/badge/version-1.0.1-b91c1c)
 ![C++](https://img.shields.io/badge/C%2B%2B-17-1f2937)
 ![Qt](https://img.shields.io/badge/Qt-6.11.1%20Quick%2FQuick3D-41cd52)
 
@@ -66,7 +66,7 @@ Design notes:
 │   └── LoadingOverlay.qml
 ├── 3d_modula/                  # 3D models / preview image / audio assets
 ├── installer/
-│   └── co_hotel.iss            # Inno Setup v1.0.0 script
+│   └── co_hotel.iss            # Inno Setup v1.0.1 script
 ├── app_icon.ico
 ├── app_icon.rc
 └── LICENSE
@@ -87,10 +87,10 @@ Stage runtime with `windeployqt6`, then compile Inno Setup:
 
 ```powershell
 # Stage
-mkdir dist\co_hotel_v1.0.0
-copy build\co_hotel.exe dist\co_hotel_v1.0.0\
-<Qt6_mingw64_path>\bin\windeployqt6.exe --release --compiler-runtime --qmldir qml dist\co_hotel_v1.0.0\co_hotel.exe
-xcopy /E /I /Y 3d_modula dist\co_hotel_v1.0.0\3d_modula
+mkdir dist\co_hotel_v1.0.1
+copy build\co_hotel.exe dist\co_hotel_v1.0.1\
+<Qt6_mingw64_path>\bin\windeployqt6.exe --release --compiler-runtime --qmldir qml dist\co_hotel_v1.0.1\co_hotel.exe
+xcopy /E /I /Y 3d_modula dist\co_hotel_v1.0.1\3d_modula
 
 # Compile installer
 "C:\Program Files (x86)\Inno Setup 6\ISCC.exe" installer\co_hotel.iss
@@ -98,7 +98,7 @@ xcopy /E /I /Y 3d_modula dist\co_hotel_v1.0.0\3d_modula
 
 ## Download
 
-- Installer (v1.0.0): see **GitHub Releases** (`co_hotel-Setup-1.0.0.exe`).
+- Installer (v1.0.1): see **GitHub Releases** (`co_hotel-Setup-1.0.1.exe`).
 
 ## License
 
